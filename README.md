@@ -85,16 +85,32 @@ I work across **STM32 / HPM real-time control**, RoboMaster competition systems,
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=HarryPotter1tech&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HarryPotter1tech&layout=compact&theme=tokyonight&hide=html,css&hide_border=true" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=HarryPotter1tech&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;rank_icon=github" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=HarryPotter1tech&amp;show_icons=true&amp;theme=default&amp;hide_border=true&amp;rank_icon=github&amp;title_color=235FEE&amp;icon_color=235FEE" />
+    <img height="180" src="https://github-readme-stats.vercel.app/api?username=HarryPotter1tech&amp;show_icons=true&amp;theme=default&amp;hide_border=true&amp;rank_icon=github&amp;title_color=235FEE&amp;icon_color=235FEE" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=HarryPotter1tech&amp;layout=compact&amp;theme=tokyonight&amp;hide=html,css&amp;hide_border=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=HarryPotter1tech&amp;layout=compact&amp;theme=default&amp;hide=html,css&amp;hide_border=true&amp;title_color=235FEE" />
+    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HarryPotter1tech&amp;layout=compact&amp;theme=default&amp;hide=html,css&amp;hide_border=true&amp;title_color=235FEE" />
+  </picture>
 </p>
 
 <p align="center">
-  <img width="80%" src="https://streak-stats.demolab.com/?user=HarryPotter1tech&theme=tokyonight&hide_border=true" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=HarryPotter1tech&amp;theme=tokyonight&amp;hide_border=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=HarryPotter1tech&amp;theme=default&amp;hide_border=true&amp;ring=235FEE&amp;fire=F99E1A&amp;currStreakLabel=235FEE" />
+    <img width="80%" src="https://streak-stats.demolab.com/?user=HarryPotter1tech&amp;theme=default&amp;hide_border=true&amp;ring=235FEE&amp;fire=F99E1A&amp;currStreakLabel=235FEE" />
+  </picture>
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=HarryPotter1tech&theme=tokyo-night&area=true&hide_border=true&custom_title=Contribution%20Timeline&radius=8" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=HarryPotter1tech&amp;theme=tokyonight" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=HarryPotter1tech&amp;theme=default" />
+    <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=HarryPotter1tech&amp;theme=default" />
+  </picture>
 </p>
 
 ---
@@ -112,5 +128,5 @@ I work across **STM32 / HPM real-time control**, RoboMaster competition systems,
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,3,4,6,10,12&height=100&section=footer" />
+  <img width="100%" src="assets/footer.svg" alt="" />
 </p>

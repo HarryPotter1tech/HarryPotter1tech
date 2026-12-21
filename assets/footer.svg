@@ -1,0 +1,6 @@
+<svg width="1200" height="72" viewBox="0 0 1200 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="footer-accent" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#235FEE"/><stop offset="1" stop-color="#22D3EE"/></linearGradient></defs>
+<path d="M0 52C180 20 370 72 594 43C824 13 1008 19 1200 43V72H0V52Z" fill="url(#footer-accent)" opacity=".13"/>
+<path d="M0 52C180 20 370 72 594 43C824 13 1008 19 1200 43" stroke="url(#footer-accent)" stroke-width="2" opacity=".65"/>
+<circle cx="594" cy="43" r="4" fill="#22D3EE"/>
+</svg>
