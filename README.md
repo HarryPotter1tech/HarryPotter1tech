@@ -1,21 +1,40 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=gradient&customColorList=0,2,3,4,6,10,12&text=HarryPotter1tech&fontAlign=50&fontAlignY=40&desc=Embedded%20%7C%20Robotics%20%7C%20Radar%20%7C%20LiDAR&descAlignY=58&descAlign=50&animation=fadeIn&fontSize=44&descSize=16" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=gradient&customColorList=0,2,3,4,6,10,12&text=HarryPotter1tech&fontAlign=50&fontAlignY=40&desc=Shenzhen%20%7C%20SLAM%20%7C%20Robotics%20%7C%20LiDAR&descAlignY=58&descAlign=50&animation=fadeIn&fontSize=44&descSize=16" />
 </p>
 
 <p align="center">
   <a href="https://github.com/HarryPotter1tech"><img src="https://img.shields.io/badge/GitHub-HarryPotter1tech-181717?style=flat-square&logo=github" /></a>
-  <img src="https://komarev.com/ghpvc/?username=HarryPotter1tech&color=F99E1A&style=flat-square" />
-  <a href="https://github.com/HarryPotter1tech?tab=followers"><img src="https://img.shields.io/github/followers/HarryPotter1tech?style=flat-square&color=236ad3" /></a>
-  <a href="https://github.com/HarryPotter1tech?tab=stars"><img src="https://img.shields.io/github/stars/HarryPotter1tech?style=flat-square&color=f1e05a" /></a>
+  <img src="https://komarev.com/ghpvc/?username=HarryPotter1tech&color=235FEE&style=flat-square" />
+  <a href="https://github.com/HarryPotter1tech?tab=followers"><img src="https://img.shields.io/github/followers/HarryPotter1tech?style=flat-square&color=235FEE&logo=github" /></a>
+  <a href="https://github.com/HarryPotter1tech?tab=stars"><img src="https://img.shields.io/github/stars/HarryPotter1tech?style=flat-square&color=F99E1A&logo=github" /></a>
+  <img src="https://img.shields.io/badge/Shenzhen-China-0ea5e9?style=flat-square&logo=googlemaps&logoColor=white" />
 </p>
 
 ---
 
-### 🧑 About Me
+## 👋 About Me
 
-Embedded systems & robotics developer based in **Shenzhen, China**, currently interning at **Manifold Tech (留形科技)** working on SLAM. Specializing in STM32/HPM real-time control, RoboMaster competition systems, SDR radar, solid-state LiDAR (WS_30PCD / Livox / Odin), ROS2, and SLAM.
+Embedded systems & robotics developer based in **Shenzhen, China**, currently interning at **Manifold Tech (留形科技)** on **SLAM**.
 
-Currently focused on **SLAM** and **multi-sensor fusion** (LiDAR + camera + radar) for autonomous systems and RoboMaster 2026 preparation. Also exploring TTS, Blender animation, and Rust GUI development.
+I work across **STM32 / HPM real-time control**, RoboMaster competition systems, SDR radar, solid-state LiDAR (WS_30PCD / Livox / Odin), ROS2, and SLAM. Currently focused on **SLAM & multi-sensor fusion (LiDAR + camera + radar)** for autonomous systems and RoboMaster 2026 — also exploring TTS, Blender animation, and Rust GUI development.
+
+<p align="center">
+  <a href="https://www.manifoldtech.cn">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/manifold-logo-light.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/manifold-logo-dark.svg">
+      <img src="assets/manifold-logo-dark.svg" alt="Manifold Tech" height="36" />
+    </picture>
+  </a>
+  <br />
+  <sub>Currently interning at <b>Manifold Tech · 留形科技</b> — SLAM &amp; Spatial Perception</sub>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/SLAM-235FEE?style=flat-square" />
+  <img src="https://img.shields.io/badge/Sensor%20Fusion-LiDAR%20%2B%20Camera%20%2B%20Radar-0ea5e9?style=flat-square" />
+  <img src="https://img.shields.io/badge/RoboMaster-2026-F99E1A?style=flat-square" />
+</p>
 
 ---
 
@@ -45,38 +64,37 @@ Currently focused on **SLAM** and **multi-sensor fusion** (LiDAR + camera + rada
 
 ### 🔭 Radar & LiDAR
 
-| Project | Stack | Updated |
-|---------|-------|---------|
-| [alliance_radar_location_lidar](https://github.com/HarryPotter1tech/alliance_radar_location_lidar) — Solid-state LiDAR localization (WS_30PCD / Livox / Odin multi-sensor fusion) | ![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=c%2B%2B&logoColor=white) ![CMake](https://img.shields.io/badge/-CMake-064F8C?style=flat&logo=cmake&logoColor=white) ![ROS2](https://img.shields.io/badge/-ROS2-22314E?style=flat&logo=ros&logoColor=white) | ![Updated](https://img.shields.io/github/last-commit/HarryPotter1tech/alliance_radar_location_lidar?style=flat&color=F99E1A) |
-| [radar-2025](https://github.com/HarryPotter1tech/radar-2025) — ARPS-unity monocular radar positioning on Unity engine | ![C#](https://img.shields.io/badge/-C%23-239120?style=flat&logo=c-sharp&logoColor=white) ![Unity](https://img.shields.io/badge/-Unity-000000?style=flat&logo=unity&logoColor=white) ![ONNX](https://img.shields.io/badge/-ONNX-005CED?style=flat&logo=onnx&logoColor=white) | ![Updated](https://img.shields.io/github/last-commit/HarryPotter1tech/radar-2025?style=flat&color=F99E1A) |
-| [ws30_lidar_core](https://github.com/HarryPotter1tech/ws30_lidar_core) — WS_30PCD_ET3 solid-state lidar core library (UDP, parser, PCD export) | ![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=c%2B%2B&logoColor=white) | ![Updated](https://img.shields.io/github/last-commit/HarryPotter1tech/ws30_lidar_core?style=flat&color=F99E1A) |
-| [radar_gui](https://github.com/HarryPotter1tech/radar_gui) — Unified radar data hub GUI (SDR / laser / vision modules) | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat&logo=rust&logoColor=white) ![iced](https://img.shields.io/badge/-iced-3B82F6?style=flat) | ![Updated](https://img.shields.io/github/last-commit/HarryPotter1tech/radar_gui?style=flat&color=F99E1A) |
-| [radar-egui-dev](https://github.com/HarryPotter1tech/radar-egui-dev) — Rust/egui radar debug GUI (ZMQ GameState, serial trigger & referee link) | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat&logo=rust&logoColor=white) | ![Updated](https://img.shields.io/github/last-commit/HarryPotter1tech/radar-egui-dev?style=flat&color=F99E1A) |
-| [alliance_radar_vision_location](https://github.com/HarryPotter1tech/alliance_radar_vision_location) — Vision target localization for RoboMaster radar subsystem | ![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) ![CMake](https://img.shields.io/badge/-CMake-064F8C?style=flat&logo=cmake&logoColor=white) | ![Updated](https://img.shields.io/github/last-commit/HarryPotter1tech/alliance_radar_vision_location?style=flat&color=F99E1A) |
+| Project | Description | Stack | Updated |
+|---------|-------------|-------|---------|
+| **[alliance_radar_location_lidar](https://github.com/HarryPotter1tech/alliance_radar_location_lidar)** | Solid-state LiDAR localization with multi-sensor fusion (WS_30PCD / Livox / Odin) | ![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=c%2B%2B&logoColor=white) ![CMake](https://img.shields.io/badge/-CMake-064F8C?style=flat&logo=cmake&logoColor=white) ![ROS2](https://img.shields.io/badge/-ROS2-22314E?style=flat&logo=ros&logoColor=white) | ![Updated](https://img.shields.io/github/last-commit/HarryPotter1tech/alliance_radar_location_lidar?style=flat&color=F99E1A) |
+| **[radar-2025](https://github.com/HarryPotter1tech/radar-2025)** | ARPS-unity monocular radar positioning on Unity | ![C#](https://img.shields.io/badge/-C%23-239120?style=flat&logo=c-sharp&logoColor=white) ![Unity](https://img.shields.io/badge/-Unity-000000?style=flat&logo=unity&logoColor=white) ![ONNX](https://img.shields.io/badge/-ONNX-005CED?style=flat&logo=onnx&logoColor=white) | ![Updated](https://img.shields.io/github/last-commit/HarryPotter1tech/radar-2025?style=flat&color=F99E1A) |
+| **[ws30_lidar_core](https://github.com/HarryPotter1tech/ws30_lidar_core)** | WS_30PCD_ET3 solid-state LiDAR core library (UDP, parser, PCD export) | ![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=c%2B%2B&logoColor=white) | ![Updated](https://img.shields.io/github/last-commit/HarryPotter1tech/ws30_lidar_core?style=flat&color=F99E1A) |
+| **[radar_gui](https://github.com/HarryPotter1tech/radar_gui)** | Unified radar data hub GUI (SDR / laser / vision modules) | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat&logo=rust&logoColor=white) ![iced](https://img.shields.io/badge/-iced-3B82F6?style=flat) | ![Updated](https://img.shields.io/github/last-commit/HarryPotter1tech/radar_gui?style=flat&color=F99E1A) |
+| **[alliance_radar_vision_location](https://github.com/HarryPotter1tech/alliance_radar_vision_location)** | Vision target localization for RoboMaster radar subsystem | ![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) ![CMake](https://img.shields.io/badge/-CMake-064F8C?style=flat&logo=cmake&logoColor=white) | ![Updated](https://img.shields.io/github/last-commit/HarryPotter1tech/alliance_radar_vision_location?style=flat&color=F99E1A) |
 
 ### 📷 Camera & Calibration
 
-| Project | Stack | Updated |
-|---------|-------|---------|
-| [hicamera_ros_driver](https://github.com/HarryPotter1tech/hicamera_ros_driver) — Hikcamera ROS driver submodule for ros launch | ![CMake](https://img.shields.io/badge/-CMake-064F8C?style=flat&logo=cmake&logoColor=white) ![ROS](https://img.shields.io/badge/-ROS-22314E?style=flat&logo=ros&logoColor=white) | ![Updated](https://img.shields.io/github/last-commit/HarryPotter1tech/hicamera_ros_driver?style=flat&color=F99E1A) |
-| [hikcamera_sdk](https://github.com/HarryPotter1tech/hikcamera_sdk) — Hikcamera MV-CS060 C++ SDK wrapper | ![C](https://img.shields.io/badge/-C-A8B9CC?style=flat&logo=c&logoColor=white) | ![Updated](https://img.shields.io/github/last-commit/HarryPotter1tech/hikcamera_sdk?style=flat&color=F99E1A) |
-| [direct_visual_lidar_calibration](https://github.com/HarryPotter1tech/direct_visual_lidar_calibration) — Target-less LiDAR-camera calibration [ROS1/ROS2] | ![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=c%2B%2B&logoColor=white) | ![Updated](https://img.shields.io/github/last-commit/HarryPotter1tech/direct_visual_lidar_calibration?style=flat&color=F99E1A) |
+| Project | Description | Stack | Updated |
+|---------|-------------|-------|---------|
+| **[hicamera_ros_driver](https://github.com/HarryPotter1tech/hicamera_ros_driver)** | Hikcamera ROS driver submodule for ros launch | ![CMake](https://img.shields.io/badge/-CMake-064F8C?style=flat&logo=cmake&logoColor=white) ![ROS](https://img.shields.io/badge/-ROS-22314E?style=flat&logo=ros&logoColor=white) | ![Updated](https://img.shields.io/github/last-commit/HarryPotter1tech/hicamera_ros_driver?style=flat&color=F99E1A) |
+| **[hikcamera_sdk](https://github.com/HarryPotter1tech/hikcamera_sdk)** | Hikcamera MV-CS060 C++ SDK wrapper | ![C](https://img.shields.io/badge/-C-A8B9CC?style=flat&logo=c&logoColor=white) | ![Updated](https://img.shields.io/github/last-commit/HarryPotter1tech/hikcamera_sdk?style=flat&color=F99E1A) |
+| **[direct_visual_lidar_calibration](https://github.com/HarryPotter1tech/direct_visual_lidar_calibration)** | Target-less LiDAR-camera calibration [ROS1/ROS2] | ![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=c%2B%2B&logoColor=white) | ![Updated](https://img.shields.io/github/last-commit/HarryPotter1tech/direct_visual_lidar_calibration?style=flat&color=F99E1A) |
 
 ### 🤖 SLAM & Autonomous Flight
 
-| Project | Stack | Updated |
-|---------|-------|---------|
-| [fast-lio-dev](https://github.com/HarryPotter1tech/fast-lio-dev) — FAST-LIO2 on ROS2 with LIO mapping features (algorithm dev & study) | ![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=c%2B%2B&logoColor=white) ![ROS2](https://img.shields.io/badge/-ROS2-22314E?style=flat&logo=ros&logoColor=white) | ![Updated](https://img.shields.io/github/last-commit/HarryPotter1tech/fast-lio-dev?style=flat&color=F99E1A) |
-| [Flight-Planning-Control](https://github.com/HarryPotter1tech/Flight-Planning-Control) — Flight planning & control project | ![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=c%2B%2B&logoColor=white) | ![Updated](https://img.shields.io/github/last-commit/HarryPotter1tech/Flight-Planning-Control?style=flat&color=F99E1A) |
+| Project | Description | Stack | Updated |
+|---------|-------------|-------|---------|
+| **[fast-lio-dev](https://github.com/HarryPotter1tech/fast-lio-dev)** | FAST-LIO2 on ROS2 with LIO mapping features (algorithm dev & study) | ![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=c%2B%2B&logoColor=white) ![ROS2](https://img.shields.io/badge/-ROS2-22314E?style=flat&logo=ros&logoColor=white) | ![Updated](https://img.shields.io/github/last-commit/HarryPotter1tech/fast-lio-dev?style=flat&color=F99E1A) |
+| **[Flight-Planning-Control](https://github.com/HarryPotter1tech/Flight-Planning-Control)** | Flight planning & control project | ![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=c%2B%2B&logoColor=white) | ![Updated](https://img.shields.io/github/last-commit/HarryPotter1tech/Flight-Planning-Control?style=flat&color=F99E1A) |
 
 ### 🧰 Tools & Web
 
-| Project | Stack | Updated |
-|---------|-------|---------|
-| [model_train](https://github.com/HarryPotter1tech/model_train) — Ultralytics YOLO26n radar target detection training (12 classes, ONNX/OpenVINO export) | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) ![ONNX](https://img.shields.io/badge/-ONNX-005CED?style=flat&logo=onnx&logoColor=white) ![OpenVINO](https://img.shields.io/badge/-OpenVINO-0068B5?style=flat&logo=intel&logoColor=white) | ![Updated](https://img.shields.io/github/last-commit/HarryPotter1tech/model_train?style=flat&color=F99E1A) |
-| [desktop-config](https://github.com/HarryPotter1tech/HarryPotter1tech/tree/main/desktop-config) — GNOME teal theme, dual-screen wallpaper & popup blur config | ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat&logo=linux&logoColor=black) | ![Updated](https://img.shields.io/github/last-commit/HarryPotter1tech/HarryPotter1tech?style=flat&color=F99E1A) |
-| [person-blog](https://github.com/HarryPotter1tech/person-blog) — Personal blog website (React + FastAPI) | ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) | ![Updated](https://img.shields.io/github/last-commit/HarryPotter1tech/person-blog?style=flat&color=F99E1A) |
-| [Webmaker](https://github.com/HarryPotter1tech/Webmaker) — Python web tool | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) | ![Updated](https://img.shields.io/github/last-commit/HarryPotter1tech/Webmaker?style=flat&color=F99E1A) |
+| Project | Description | Stack | Updated |
+|---------|-------------|-------|---------|
+| **[model_train](https://github.com/HarryPotter1tech/model_train)** | Ultralytics YOLO26n radar target detection training (12 classes, ONNX/OpenVINO export) | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) ![ONNX](https://img.shields.io/badge/-ONNX-005CED?style=flat&logo=onnx&logoColor=white) ![OpenVINO](https://img.shields.io/badge/-OpenVINO-0068B5?style=flat&logo=intel&logoColor=white) | ![Updated](https://img.shields.io/github/last-commit/HarryPotter1tech/model_train?style=flat&color=F99E1A) |
+| **[desktop-config](https://github.com/HarryPotter1tech/HarryPotter1tech/tree/main/desktop-config)** | GNOME teal theme, dual-screen wallpaper & popup blur config | ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat&logo=linux&logoColor=black) | ![Updated](https://img.shields.io/github/last-commit/HarryPotter1tech/HarryPotter1tech?style=flat&color=F99E1A) |
+| **[person-blog](https://github.com/HarryPotter1tech/person-blog)** | Personal blog website (React + FastAPI) | ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) | ![Updated](https://img.shields.io/github/last-commit/HarryPotter1tech/person-blog?style=flat&color=F99E1A) |
+| **[Webmaker](https://github.com/HarryPotter1tech/Webmaker)** | Python web tool | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) | ![Updated](https://img.shields.io/github/last-commit/HarryPotter1tech/Webmaker?style=flat&color=F99E1A) |
 
 ---
 
@@ -105,21 +123,6 @@ Currently focused on **SLAM** and **multi-sensor fusion** (LiDAR + camera + rada
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HarryPotter1tech/HarryPotter1tech/output/github-contribution-grid-snake.svg" />
     <img alt="snake eating contributions" src="https://raw.githubusercontent.com/HarryPotter1tech/HarryPotter1tech/output/github-contribution-grid-snake.svg" />
   </picture>
-</p>
-
----
-
-## 📈 Summary Dashboard
-
-<p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=HarryPotter1tech&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=HarryPotter1tech&theme=tokyonight" />
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=HarryPotter1tech&theme=tokyonight" />
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=HarryPotter1tech&theme=tokyonight" />
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=HarryPotter1tech&theme=tokyonight&utcOffset=8" />
 </p>
 
 ---
