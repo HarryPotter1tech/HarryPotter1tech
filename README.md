@@ -13,9 +13,9 @@
 
 ### 🧑 About Me
 
-Embedded systems & robotics developer from **Nanjing, China**. Specializing in STM32/HPM real-time control, RoboMaster competition systems, SDR radar, solid-state LiDAR (WS_30PCD / Livox / Odin), ROS2, and SLAM.
+Embedded systems & robotics developer based in **Shenzhen, China**, currently interning at **Manifold Tech (留形科技)** working on SLAM. Specializing in STM32/HPM real-time control, RoboMaster competition systems, SDR radar, solid-state LiDAR (WS_30PCD / Livox / Odin), ROS2, and SLAM.
 
-Currently focused on **multi-sensor fusion** (LiDAR + camera + radar) for autonomous systems and RoboMaster 2026 preparation. Also exploring TTS, Blender animation, and Rust GUI development.
+Currently focused on **SLAM** and **multi-sensor fusion** (LiDAR + camera + radar) for autonomous systems and RoboMaster 2026 preparation. Also exploring TTS, Blender animation, and Rust GUI development.
 
 ---
 
