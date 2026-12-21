@@ -62,13 +62,6 @@ Currently focused on **SLAM** and **multi-sensor fusion** (LiDAR + camera + rada
 | [hikcamera_sdk](https://github.com/HarryPotter1tech/hikcamera_sdk) — Hikcamera MV-CS060 C++ SDK wrapper | ![C](https://img.shields.io/badge/-C-A8B9CC?style=flat&logo=c&logoColor=white) | ![Updated](https://img.shields.io/github/last-commit/HarryPotter1tech/hikcamera_sdk?style=flat&color=F99E1A) |
 | [direct_visual_lidar_calibration](https://github.com/HarryPotter1tech/direct_visual_lidar_calibration) — Target-less LiDAR-camera calibration [ROS1/ROS2] | ![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=c%2B%2B&logoColor=white) | ![Updated](https://img.shields.io/github/last-commit/HarryPotter1tech/direct_visual_lidar_calibration?style=flat&color=F99E1A) |
 
-### 🎯 Control & Auto Aim
-
-| Project | Stack | Updated |
-|---------|-------|---------|
-| [rmcs_auto_aim_v2_study](https://github.com/HarryPotter1tech/rmcs_auto_aim_v2_study) — Auto Aim System for RoboMaster Control System | ![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=c%2B%2B&logoColor=white) | ![Updated](https://img.shields.io/github/last-commit/HarryPotter1tech/rmcs_auto_aim_v2_study?style=flat&color=F99E1A) |
-| [alliance_auto_aim_test](https://github.com/HarryPotter1tech/alliance_auto_aim_test) — Low-coupling auto aim system lib | ![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=c%2B%2B&logoColor=white) | ![Updated](https://img.shields.io/github/last-commit/HarryPotter1tech/alliance_auto_aim_test?style=flat&color=F99E1A) |
-
 ### 🤖 SLAM & Autonomous Flight
 
 | Project | Stack | Updated |
@@ -84,13 +77,6 @@ Currently focused on **SLAM** and **multi-sensor fusion** (LiDAR + camera + rada
 | [desktop-config](https://github.com/HarryPotter1tech/HarryPotter1tech/tree/main/desktop-config) — GNOME teal theme, dual-screen wallpaper & popup blur config | ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat&logo=linux&logoColor=black) | ![Updated](https://img.shields.io/github/last-commit/HarryPotter1tech/HarryPotter1tech?style=flat&color=F99E1A) |
 | [person-blog](https://github.com/HarryPotter1tech/person-blog) — Personal blog website (React + FastAPI) | ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) | ![Updated](https://img.shields.io/github/last-commit/HarryPotter1tech/person-blog?style=flat&color=F99E1A) |
 | [Webmaker](https://github.com/HarryPotter1tech/Webmaker) — Python web tool | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) | ![Updated](https://img.shields.io/github/last-commit/HarryPotter1tech/Webmaker?style=flat&color=F99E1A) |
-
-### 🎨 Animation & Media
-
-| Project | Stack | Updated |
-|---------|-------|---------|
-| [Animations](https://github.com/HarryPotter1tech/Animations) — RoboMaster Energy Mechanism animations | ![Blender](https://img.shields.io/badge/-Blender-F5792A?style=flat&logo=blender&logoColor=white) | ![Updated](https://img.shields.io/github/last-commit/HarryPotter1tech/Animations?style=flat&color=F99E1A) |
-| [Tinge-TTS](https://github.com/HarryPotter1tech/Tinge-TTS) — Text-to-Speech project | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) | ![Updated](https://img.shields.io/github/last-commit/HarryPotter1tech/Tinge-TTS?style=flat&color=F99E1A) |
 
 ---
 
