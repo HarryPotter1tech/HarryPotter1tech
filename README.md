@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=gradient&customColorList=0,2,3,4,6,10,12&text=HarryPotter1tech&fontAlign=50&fontAlignY=40&desc=Shenzhen%20%7C%20SLAM%20%7C%20Robotics%20%7C%20LiDAR&descAlignY=58&descAlign=50&animation=fadeIn&fontSize=44&descSize=16" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" />
+    <img src="assets/header-light.svg" alt="HarryPotter1tech — SLAM Intern @ Manifold Tech" width="100%" />
+  </picture>
 </p>
 
 <p align="center">
@@ -7,7 +11,6 @@
   <img src="https://komarev.com/ghpvc/?username=HarryPotter1tech&color=235FEE&style=flat-square" />
   <a href="https://github.com/HarryPotter1tech?tab=followers"><img src="https://img.shields.io/github/followers/HarryPotter1tech?style=flat-square&color=235FEE&logo=github" /></a>
   <a href="https://github.com/HarryPotter1tech?tab=stars"><img src="https://img.shields.io/github/stars/HarryPotter1tech?style=flat-square&color=F99E1A&logo=github" /></a>
-  <img src="https://img.shields.io/badge/Shenzhen-China-0ea5e9?style=flat-square&logo=googlemaps&logoColor=white" />
 </p>
 
 ---
@@ -17,18 +20,6 @@
 Embedded systems & robotics developer based in **Shenzhen, China**, currently interning at **Manifold Tech (留形科技)** on **SLAM**.
 
 I work across **STM32 / HPM real-time control**, RoboMaster competition systems, SDR radar, solid-state LiDAR (WS_30PCD / Livox / Odin), ROS2, and SLAM. Currently focused on **SLAM & multi-sensor fusion (LiDAR + camera + radar)** for autonomous systems and RoboMaster 2026 — also exploring TTS, Blender animation, and Rust GUI development.
-
-<p align="center">
-  <a href="https://www.manifoldtech.cn">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/manifold-logo-light.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/manifold-logo-dark.svg">
-      <img src="assets/manifold-logo-dark.svg" alt="Manifold Tech" height="36" />
-    </picture>
-  </a>
-  <br />
-  <sub>Currently interning at <b>Manifold Tech · 留形科技</b> — SLAM &amp; Spatial Perception</sub>
-</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/SLAM-235FEE?style=flat-square" />
