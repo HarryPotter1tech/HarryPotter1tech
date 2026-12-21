@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.png" alt="HarryPotter1tech — Stay curious. Keep building." width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=gradient&customColorList=0,2,3,4,6,10,12&text=HarryPotter1tech&fontAlign=50&fontAlignY=40&desc=Stay%20Curious%20%7C%20Keep%20Building&descAlignY=58&descAlign=50&animation=fadeIn&fontSize=44&descSize=16" />
 </p>
 
 <p align="center">
@@ -154,5 +154,5 @@ Embedded systems & robotics developer based in **Shenzhen, China**. I build perc
 ---
 
 <p align="center">
-  <img width="100%" src="assets/footer.svg" alt="" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,3,4,6,10,12&height=100&section=footer" />
 </p>
