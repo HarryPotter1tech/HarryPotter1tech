@@ -27,13 +27,6 @@ I work across **STM32 / HPM real-time control**, RoboMaster competition systems,
   <img src="https://img.shields.io/badge/RoboMaster-2026-F99E1A?style=flat-square" />
 </p>
 
----
-
-## 🏆 Achievements
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=HarryPotter1tech&theme=tokyonight&column=8&margin-w=8&no-frame=true&rank=-C,-?" />
-</p>
 
 ---
 
